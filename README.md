@@ -1,4 +1,4 @@
-# Hi, I'm agashwhiz-bot 👋
+# Hi, I'm agashwhiz 👋
 
 I build web applications and experiment with practical software solutions.
 
